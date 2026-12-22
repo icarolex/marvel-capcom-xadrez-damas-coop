@@ -1,0 +1,1 @@
+{"name":"marvel-capcom-xadrez-damas-coop","version":"1.0.0","description":"Marvel vs Capcom: Xadrez e Damas — relay do multiplayer online (2 jogadores, sala com código).","main":"server.js","engines":{"node":">=18"},"scripts":{"start":"node server.js","test":"node test/online.js"}}

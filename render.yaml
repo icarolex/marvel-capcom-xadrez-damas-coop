@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: marvel-capcom-xadrez-damas-coop
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
